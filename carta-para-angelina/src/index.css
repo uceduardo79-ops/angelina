@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root{color-scheme:dark}
+body{margin:0;background:#000;color:#f3e9dc;font-family:"EB Garamond",Georgia,serif;font-size:1.2rem;line-height:1.7;overflow-x:hidden}
+.glow{background:radial-gradient(ellipse 80% 55% at 50% 40%,#6e102966,transparent 70%)}
+.frame{border:1px solid #cfa96866;padding:.5rem;box-shadow:0 30px 80px #6e102955}
+.frame img{display:block;width:100%;height:auto}
+.btn{border:1px solid #cfa968;border-radius:99px;padding:.9rem 1.8rem;background:linear-gradient(#8a1734,#520b1f);cursor:pointer}
+button:focus-visible{outline:2px solid #cfa968;outline-offset:4px}
